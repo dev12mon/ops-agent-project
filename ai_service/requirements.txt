@@ -1,0 +1,14 @@
+# API & Web Server
+fastapi
+uvicorn
+
+# SRE Observability
+prometheus-client
+
+# AI & Agent Frameworks
+langchain
+langgraph
+mcp
+
+# Environment variables
+python-dotenv
